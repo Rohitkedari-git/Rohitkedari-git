@@ -54,14 +54,14 @@
   <g transform="translate(730,35)">
     <rect x="0" y="0" width="130" height="60" rx="10" fill="#0d1117" stroke="#ff007f" stroke-width="2" filter="url(#softGlow)"/>
     <text x="65" y="24" text-anchor="middle" font-family="'Courier New', monospace" font-size="12" fill="#ff007f">LEVEL</text>
-    <text x="65" y="50" text-anchor="middle" font-family="'Courier New', monospace" font-size="26" font-weight="700" fill="#ffffff">21</text>
+    <text x="65" y="50" text-anchor="middle" font-family="'Courier New', monospace" font-size="26" font-weight="700" fill="#ffffff">66</text>
   </g>
 
   <!-- XP bar -->
   <text x="50" y="150" font-family="'Courier New', monospace" font-size="13" fill="#39ff14">XP</text>
   <rect x="90" y="138" width="760" height="16" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
   <rect x="92" y="140" width="600" height="12" rx="6" fill="url(#barFill)"/>
-  <text x="860" y="150" text-anchor="end" font-family="'Courier New', monospace" font-size="12" fill="#8b949e">7,940 / 10,000</text>
+  <text x="860" y="150" text-anchor="end" font-family="'Courier New', monospace" font-size="12" fill="#8b949e">8.88 / 10,000</text>
 
   <!-- class chips -->
   <g font-family="'Courier New', monospace" font-size="13" font-weight="700">
